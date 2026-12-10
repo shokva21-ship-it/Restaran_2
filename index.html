@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AURORA — Fine Dining & Modern Bistro</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="style.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+            rel="stylesheet">
+    </head>
+    <body>
+        <header class="navbar" id="navbar">
+            <div class="container nav-inner">
+                <a href="#" class="brand">
+                    <span class="brand-mark">A</span>
+                    <span class="brand-text">AURORA</span>
+                </a>
+                <nav class="nav-links" id="navLinks">
+                    <a href="#story">Our Story</a>
+                    <a href="#experiences">Experiences</a>
+                    <a href="#menu">Seasonal Menu</a>
+                    <a href="#gallery">Inside Aurora</a>
+                    <a href="#contact">Visit & Hours</a>
+                </nav>
+                <div class="nav-actions">
+                    <button class="btn-ghost" id="openDrawerBtn" type="button">
+                        Tasting List <span class="badge-count"
+                            id="tastingCount">0</span>
+                    </button>
+                    <button class="btn-gold" id="openResModalBtn"
+                        type="button">Reserve Table</button>
+                    <button class="hamburger" id="hamburgerBtn" type="button"
+                        aria-label="Toggle Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-glow"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">SoHo, New York · Open Fire & Seasonal
+                        Cellar</p>
+                    <h1 class="hero-title">Where <em>Hearth</em> Meets Quiet
+                        Luxury.</h1>
+                    <p class="hero-subtitle">
+                        An intimate modern bistro crafting wood-fired coastal
+                        cuisine, rare biodynamic pairings,
+                        and unhurried evening rituals beneath warm candlelight.
+                    </p>
+                    <div class="hero-cta-row">
+                        <a href="#menu" class="btn-gold">Explore Seasonal
+                            Menu</a>
+                        <a href="#experiences" class="btn-outline">Private
+                            Experiences</a>
+                    </div>
+                    <div class="hero-metrics">
+                        <div>
+                            <strong>680+</strong>
+                            <span>Cellar Labels</span>
+                        </div>
+                        <span class="divider-dot"></span>
+                        <div>
+                            <strong>18</strong>
+                            <span>Seasonal Plates</span>
+                        </div>
+                        <span class="divider-dot"></span>
+                        <div>
+                            <strong>5:00 PM – 11:30 PM</strong>
+                            <span>Nightly Service</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-card">
+                    <div class="hero-card-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+                            alt="Wood-fired prime ribeye plated with charred herbs and jus">
+                        <span class="media-tag">Autumn / Winter Tasting</span>
+                    </div>
+                    <div class="hero-card-body">
+                        <span class="card-kicker">Tonight's Feature</span>
+                        <h3>Smoke, Sea & Ember</h3>
+                        <p>Dry-aged ribeye over white oak coals, Hokkaido
+                            scallop crudo, and black truffle jus.</p>
+                        <div class="hero-card-footer">
+                            <span class="price-highlight">$195 <em>/
+                                    guest</em></span>
+                            <button class="btn-link" id="quickReserveFeature"
+                                type="button">Book Tasting →</button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <form class="quick-bar container" id="quickBookingForm">
+                <div class="quick-field">
+                    <label for="qGuests">Guests</label>
+                    <select id="qGuests">
+                        <option value="2 Guests">2 Guests</option>
+                        <option value="3 Guests">3 Guests</option>
+                        <option value="4 Guests" selected>4 Guests</option>
+                        <option value="6 Guests">6 Guests</option>
+                        <option value="8 Guests">8 Guests</option>
+                    </select>
+                </div>
+                <div class="quick-field">
+                    <label for="qDate">Date</label>
+                    <input type="date" id="qDate">
+                </div>
+                <div class="quick-field">
+                    <label for="qTime">Seating</label>
+                    <select id="qTime">
+                        <option value="5:30 PM">5:30 PM</option>
+                        <option value="6:45 PM">6:45 PM</option>
+                        <option value="8:00 PM" selected>8:00 PM</option>
+                        <option value="9:15 PM">9:15 PM</option>
+                        <option value="10:15 PM">10:15 PM</option>
+                    </select>
+                </div>
+                <div class="quick-field">
+                    <label for="qZone">Dining Room</label>
+                    <select id="qZone">
+                        <option value="Main Dining Room">Main Dining
+                            Room</option>
+                        <option value="Chef's Tasting Counter">Chef's Tasting
+                            Counter</option>
+                        <option value="The Wine Vault">The Wine Vault</option>
+                        <option value="Terrace Sunset Lounge">Terrace Sunset
+                            Lounge</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-gold quick-submit">Find
+                    Table</button>
+            </form>
+        </section>
+
+        <section class="section story-section" id="story">
+            <div class="container story-grid">
+                <div class="story-media-stack">
+                    <figure class="story-photo-main">
+                        <img
+                            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80"
+                            alt="Chef plating fine dining course in warm kitchen lighting">
+                        <figcaption>Hearth & Precision — Executive
+                            Kitchen</figcaption>
+                    </figure>
+                    <figure class="story-photo-secondary">
+                        <img
+                            src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80"
+                            alt="Sommelier pouring red wine into crystal glass">
+                        <figcaption>Old-World Cellar & Low-Intervention
+                            Vintages</figcaption>
+                    </figure>
+                </div>
+                <div class="story-copy">
+                    <p class="eyebrow">Our Philosophy</p>
+                    <h2 class="section-title">Ingredients chosen at peak
+                        ripeness, cooked over live ember.</h2>
+                    <p>
+                        At AURORA, every menu is shaped by small coastal
+                        fisheries, heritage orchards, and
+                        family-run vineyards. Our kitchen pairs French bistro
+                        technique with subtle wood-smoke
+                        depth—allowing pure textures and natural acidity to lead
+                        every course.
+                    </p>
+                    <p>
+                        Whether you linger over a two-glass bar supper or gather
+                        for a multi-course cellar
+                        celebration, pacing and warmth remain at the center of
+                        the evening.
+                    </p>
+                    <div class="story-pillars">
+                        <div class="pillar">
+                            <h4>Live-Fire Hearth</h4>
+                            <p>Seasoned white oak and applewood coals impart
+                                clean aroma without overpowering delicate
+                                seafood.</p>
+                        </div>
+                        <div class="pillar">
+                            <h4>Living Cellar</h4>
+                            <p>Curated grower Champagnes, Burgundy verticals,
+                                and coastal whites poured by the glass or
+                                bottle.</p>
+                        </div>
+                        <div class="pillar">
+                            <h4>Unhurried Hospitality</h4>
+                            <p>Thoughtful course intervals and intuitive service
+                                tailored to celebration, conversation, or quiet
+                                focus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section exp-section" id="experiences">
+            <div class="container">
+                <div class="section-head centered">
+                    <p class="eyebrow">Signature Spaces</p>
+                    <h2 class="section-title">Distinct Rooms for Every Mood</h2>
+                    <p class="section-lead">
+                        From front-row kitchen choreography to candlelit
+                        subterranean wine tastings, choose the setting that fits
+                        your night.
+                    </p>
+                </div>
+
+                <div class="exp-grid">
+                    <article class="exp-card">
+                        <div class="exp-thumb">
+                            <img
+                                src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80"
+                                alt="Chef tasting counter overlooking open kitchen">
+                        </div>
+                        <div class="exp-body">
+                            <span class="exp-tag">10 Seats Nightly</span>
+                            <h3>Chef's Tasting Counter</h3>
+                            <p>Sit inches from the pass for a guided progression
+                                of seasonal micro-courses finished with
+                                tableside sauces and smoke.</p>
+                            <ul class="exp-meta">
+                                <li>7-Course Progression</li>
+                                <li>Optional Sommelier Flight</li>
+                            </ul>
+                            <button class="btn-outline exp-book"
+                                data-zone="Chef's Tasting Counter"
+                                type="button">Reserve Counter</button>
+                        </div>
+                    </article>
+
+                    <article class="exp-card featured">
+                        <div class="exp-thumb">
+                            <img
+                                src="https://images.unsplash.com/photo-1528823872057-9c018a7a7553?auto=format&fit=crop&w=900&q=80"
+                                alt="Candlelit wine cellar with glass and bottles">
+                        </div>
+                        <div class="exp-body">
+                            <span class="exp-tag">Up to 14 Guests</span>
+                            <h3>The Wine Vault</h3>
+                            <p>Surrounded by limestone racks and rare library
+                                vintages, our private cellar room hosts bespoke
+                                tasting dinners and milestones.</p>
+                            <ul class="exp-meta">
+                                <li>Dedicated Sommelier</li>
+                                <li>Custom Printed Menus</li>
+                            </ul>
+                            <button class="btn-gold exp-book"
+                                data-zone="The Wine Vault" type="button">Reserve
+                                Vault</button>
+                        </div>
+                    </article>
+
+                    <article class="exp-card">
+                        <div class="exp-thumb">
+                            <img
+                                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                                alt="Warm evening lounge dining room with ambient lighting">
+                        </div>
+                        <div class="exp-body">
+                            <span class="exp-tag">Walk-Ins & Bookings</span>
+                            <h3>Terrace Sunset Lounge</h3>
+                            <p>A relaxed evening sanctuary for raw bar plates,
+                                chargrilled skewers, botanical aperitifs, and
+                                late-night desserts.</p>
+                            <ul class="exp-meta">
+                                <li>À La Carte & Cocktails</li>
+                                <li>Late Seating Until 11:30 PM</li>
+                            </ul>
+                            <button class="btn-outline exp-book"
+                                data-zone="Terrace Sunset Lounge"
+                                type="button">Reserve Lounge</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Curated Carte</p>
+                        <h2 class="section-title">Seasonal Menu</h2>
+                    </div>
+                    <div class="mode-switch" role="group"
+                        aria-label="Menu Mode">
+                        <button class="mode-btn active" data-mode="alacarte"
+                            type="button">À La Carte (18)</button>
+                        <button class="mode-btn" data-mode="tasting"
+                            type="button">7-Course Tasting</button>
+                    </div>
+                </div>
+
+                <div id="alaCarteView">
+                    <div class="category-tabs" id="categoryTabs">
+                        <button class="cat-tab active" data-category="All"
+                            type="button">All (18)</button>
+                        <button class="cat-tab" data-category="Starters"
+                            type="button">Starters (4)</button>
+                        <button class="cat-tab" data-category="Signature Mains"
+                            type="button">Signature Mains (4)</button>
+                        <button class="cat-tab" data-category="Wood-Fired Grill"
+                            type="button">Wood-Fired Grill (4)</button>
+                        <button class="cat-tab" data-category="Desserts"
+                            type="button">Desserts (3)</button>
+                        <button class="cat-tab"
+                            data-category="Sommelier Pairings"
+                            type="button">Sommelier Pairings (3)</button>
+                    </div>
+
+                    <div class="menu-grid" id="menuGrid">
+                        <article class="dish-card" data-category="Starters">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80"
+                                    alt="Hokkaido Scallop Crudo">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Hokkaido Scallop
+                                        Crudo</h3>
+                                    <span class="dish-diet">GF · Raw</span>
+                                </div>
+                                <p class="dish-desc">Crisp green apple, yuzu
+                                    kosho oil, sea lettuce, and toasted fennel
+                                    pollen.</p>
+                                <p class="dish-note">Pair: Blanc de Blancs
+                                    Champagne</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$28</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Hokkaido Scallop Crudo"
+                                    data-price="28">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card" data-category="Starters">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=400&q=80"
+                                    alt="Ember-Roasted Beet Tartare">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Ember-Roasted Beet
+                                        Tartare</h3>
+                                    <span class="dish-diet">Vegetarian ·
+                                        GF</span>
+                                </div>
+                                <p class="dish-desc">Smoked whipped ricotta,
+                                    aged sherry reduction, pistachio dukkah, and
+                                    sorrel.</p>
+                                <p class="dish-note">Origin: Hudson Valley
+                                    Biodynamic Farms</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$22</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Ember-Roasted Beet Tartare"
+                                    data-price="22">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card" data-category="Starters">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=400&q=80"
+                                    alt="Charred Spanish Octopus">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Charred Spanish
+                                        Octopus</h3>
+                                    <span class="dish-diet">GF</span>
+                                </div>
+                                <p class="dish-desc">Smoked piquillo purée,
+                                    crispy chickpeas, saffron aioli, and
+                                    preserved Meyer lemon.</p>
+                                <p class="dish-note">Pair: Albariño, Rías
+                                    Baixas</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$31</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Charred Spanish Octopus"
+                                    data-price="31">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card" data-category="Starters">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80"
+                                    alt="Honeynut Squash Velouté">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Honeynut Squash
+                                        Velouté</h3>
+                                    <span class="dish-diet">Vegetarian</span>
+                                </div>
+                                <p class="dish-desc">Sage brown butter, toasted
+                                    pumpkin seed praline, and 25-year Modena
+                                    balsamic.</p>
+                                <p class="dish-note">Served tableside from
+                                    copper tureen</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$24</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Honeynut Squash Velouté"
+                                    data-price="24">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Signature Mains">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80"
+                                    alt="Pan-Seared Wild Turbot">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Pan-Seared Wild
+                                        Turbot</h3>
+                                    <span class="dish-diet">Chef
+                                        Signature</span>
+                                </div>
+                                <p class="dish-desc">Champagne mussel emulsion,
+                                    charred baby leeks, and Osetra caviar beurre
+                                    blanc.</p>
+                                <p class="dish-note">Line-caught North Atlantic
+                                    · Pair: Chablis 1er Cru</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$58</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Pan-Seared Wild Turbot"
+                                    data-price="58">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Signature Mains">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=400&q=80"
+                                    alt="Black Truffle Tagliolini">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Black Truffle
+                                        Tagliolini</h3>
+                                    <span class="dish-diet">Vegetarian</span>
+                                </div>
+                                <p class="dish-desc">Hand-cut 36-yolk pasta,
+                                    36-month Parmigiano Reggiano, and shaved
+                                    Périgord truffle.</p>
+                                <p class="dish-note">Pair: Barolo DOCG,
+                                    Piedmont</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$49</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Black Truffle Tagliolini"
+                                    data-price="49">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Signature Mains">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=400&q=80"
+                                    alt="Butter-Poached Maine Lobster">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Butter-Poached Maine
+                                        Lobster</h3>
+                                    <span class="dish-diet">GF</span>
+                                </div>
+                                <p class="dish-desc">Saffron fennel risotto,
+                                    bisque glaze, blood orange segments, and
+                                    coastal herbs.</p>
+                                <p class="dish-note">Pair: Meursault Village,
+                                    Burgundy</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$66</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Butter-Poached Maine Lobster"
+                                    data-price="66">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Signature Mains">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=400&q=80"
+                                    alt="Crispy Duck Breast à l'Orange">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Dry-Aged Rohan Duck
+                                        Breast</h3>
+                                    <span class="dish-diet">GF</span>
+                                </div>
+                                <p class="dish-desc">14-day crown aged, spiced
+                                    hibiscus jus, roasted salsify, and charred
+                                    endive.</p>
+                                <p class="dish-note">Pair: Gevrey-Chambertin
+                                    Pinot Noir</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$54</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Dry-Aged Rohan Duck Breast"
+                                    data-price="54">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Wood-Fired Grill">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+                                    alt="35-Day Dry-Aged Ribeye">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">35-Day Dry-Aged Ribeye
+                                        (14oz)</h3>
+                                    <span class="dish-diet">White Oak
+                                        Ember</span>
+                                </div>
+                                <p class="dish-desc">Roasted bone marrow crust,
+                                    charred maitake mushrooms, and black garlic
+                                    jus.</p>
+                                <p class="dish-note">Creekstone Prime · Pair:
+                                    Pauillac Bordeaux</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$78</span>
+                                <button class="add-btn" type="button"
+                                    data-name="35-Day Dry-Aged Ribeye (14oz)"
+                                    data-price="78">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Wood-Fired Grill">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80"
+                                    alt="A5 Miyazaki Wagyu Striploin">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">A5 Miyazaki Wagyu
+                                        Striploin</h3>
+                                    <span class="dish-diet">Binchotan
+                                        Sear</span>
+                                </div>
+                                <p class="dish-desc">Smoked Maldon salt,
+                                    fermented black peppercorn reduction, and
+                                    crispy potato mille-feuille.</p>
+                                <p class="dish-note">4oz Tasting Cut · Certified
+                                    Japanese A5</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$115</span>
+                                <button class="add-btn" type="button"
+                                    data-name="A5 Miyazaki Wagyu Striploin"
+                                    data-price="115">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Wood-Fired Grill">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=400&q=80"
+                                    alt="Herb-Crusted Colorado Lamb Rack">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Ember-Grilled Colorado
+                                        Lamb Rack</h3>
+                                    <span class="dish-diet">GF</span>
+                                </div>
+                                <p class="dish-desc">Smoked eggplant caviar,
+                                    blistered heirloom tomatoes, rosemary lamb
+                                    jus, and mint oil.</p>
+                                <p class="dish-note">Pair: Côte-Rôtie Syrah,
+                                    Northern Rhône</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$64</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Ember-Grilled Colorado Lamb Rack"
+                                    data-price="64">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Wood-Fired Grill">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80"
+                                    alt="Whole Hearth-Roasted Branzino">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Whole Hearth-Roasted
+                                        Branzino</h3>
+                                    <span class="dish-diet">GF · For One or
+                                        Two</span>
+                                </div>
+                                <p class="dish-desc">Stuffed with Meyer lemon,
+                                    wild oregano, caperberry brown butter, and
+                                    grilled broccolini.</p>
+                                <p class="dish-note">Deboned tableside upon
+                                    request</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$56</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Whole Hearth-Roasted Branzino"
+                                    data-price="56">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card" data-category="Desserts">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80"
+                                    alt="Valrhona Guanaja Chocolate Tart">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Valrhona 70% Chocolate
+                                        Tart</h3>
+                                    <span class="dish-diet">Patisserie</span>
+                                </div>
+                                <p class="dish-desc">Roasted Piedmont hazelnut
+                                    gelato, espresso caramel, and Arbequina
+                                    olive oil.</p>
+                                <p class="dish-note">Pair: Banyuls Rimage Vin
+                                    Doux</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$19</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Valrhona 70% Chocolate Tart"
+                                    data-price="19">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card" data-category="Desserts">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80"
+                                    alt="Smoked Vanilla Bean Crème Brûlée">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Smoked Vanilla
+                                        Mille-Feuille</h3>
+                                    <span class="dish-diet">Vegetarian</span>
+                                </div>
+                                <p class="dish-desc">Caramelized puff pastry
+                                    layers, Madagascar bourbon vanilla diplomat,
+                                    and poached pear.</p>
+                                <p class="dish-note">Baked to order · 15 min
+                                    preparation</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$18</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Smoked Vanilla Mille-Feuille"
+                                    data-price="18">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card" data-category="Desserts">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1452195100486-9cc805987862?auto=format&fit=crop&w=400&q=80"
+                                    alt="Artisanal Cheese Selection">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Cellar Artisanal
+                                        Cheese Board</h3>
+                                    <span class="dish-diet">3 or 5
+                                        Selections</span>
+                                </div>
+                                <p class="dish-desc">24-month Comté, Roquefort
+                                    Papillon, triple-crème Brillat-Savarin, and
+                                    wildflower honeycomb.</p>
+                                <p class="dish-note">Served with warm walnut-fig
+                                    levain</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$26</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Cellar Artisanal Cheese Board"
+                                    data-price="26">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Sommelier Pairings">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=400&q=80"
+                                    alt="Sommelier Reserve Wine Flight">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Sommelier Reserve
+                                        Flight (4 Pours)</h3>
+                                    <span class="dish-diet">Cellar
+                                        Curation</span>
+                                </div>
+                                <p class="dish-desc">Grower Champagne, Premier
+                                    Cru Chablis, Left-Bank Bordeaux, and vintage
+                                    Sauternes.</p>
+                                <p class="dish-note">Curated nightly by Head
+                                    Sommelier</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$85</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Sommelier Reserve Flight (4 Pours)"
+                                    data-price="85">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Sommelier Pairings">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=400&q=80"
+                                    alt="Smoked Fig & Mezcal Old Fashioned">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Smoked Fig & Oak Old
+                                        Fashioned</h3>
+                                    <span class="dish-diet">Hearth
+                                        Cocktail</span>
+                                </div>
+                                <p class="dish-desc">Small-batch bourbon, black
+                                    mission fig reduction, walnut bitters, and
+                                    charred cinnamon smoke.</p>
+                                <p class="dish-note">Smoked tableside under
+                                    crystal cloche</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$23</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Smoked Fig & Oak Old Fashioned"
+                                    data-price="23">+ Add</button>
+                            </div>
+                        </article>
+
+                        <article class="dish-card"
+                            data-category="Sommelier Pairings">
+                            <div class="dish-img">
+                                <img
+                                    src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=400&q=80"
+                                    alt="Botanical Zero-Proof Pairing">
+                            </div>
+                            <div>
+                                <div class="dish-top">
+                                    <h3 class="dish-name">Botanical Zero-Proof
+                                        Flight</h3>
+                                    <span class="dish-diet">Non-Alcoholic</span>
+                                </div>
+                                <p class="dish-desc">House-fermented white peach
+                                    kombucha, smoked lapsang tea infusion, and
+                                    verjus spritz.</p>
+                                <p class="dish-note">3 paired pours crafted
+                                    in-house</p>
+                            </div>
+                            <div class="dish-right">
+                                <span class="dish-price">$48</span>
+                                <button class="add-btn" type="button"
+                                    data-name="Botanical Zero-Proof Flight"
+                                    data-price="48">+ Add</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="tastingView" class="tasting-panel hidden">
+                    <div class="tasting-header">
+                        <div>
+                            <span class="exp-tag">Chef's Degustation
+                                Experience</span>
+                            <h3>The Aurora Seven-Course Journey</h3>
+                            <p>A cohesive narrative from crisp coastal raw bar
+                                to white-oak hearth cuts and warm
+                                patisserie.</p>
+                        </div>
+                        <div class="tasting-pricing">
+                            <div class="price-box">
+                                <span>Tasting Menu</span>
+                                <strong>$195</strong>
+                                <small>per guest</small>
+                            </div>
+                            <div class="price-box gold-border">
+                                <span>With Wine Flight</span>
+                                <strong>$295</strong>
+                                <small>per guest</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <ol class="tasting-courses">
+                        <li>
+                            <span class="course-num">01</span>
+                            <div>
+                                <h4>Hokkaido Scallop & Green Apple</h4>
+                                <p>Yuzu kosho oil, sea lettuce, crisp fennel
+                                    pollen · <em>Pair: Blanc de Blancs
+                                        Champagne</em></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="course-num">02</span>
+                            <div>
+                                <h4>Charred Octopus & Smoked Piquillo</h4>
+                                <p>Crispy chickpeas, saffron aioli, Meyer lemon
+                                    · <em>Pair: Albariño, Rías Baixas</em></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="course-num">03</span>
+                            <div>
+                                <h4>Roasted Honeynut Squash Velouté</h4>
+                                <p>Toasted pumpkin seed praline, aged balsamic,
+                                    sage brown butter · <em>Pair: Meursault
+                                        Village</em></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="course-num">04</span>
+                            <div>
+                                <h4>Pan-Seared Wild Turbot</h4>
+                                <p>Champagne mussel emulsion, baby leeks, caviar
+                                    beurre blanc · <em>Pair: Chablis Premier
+                                        Cru</em></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="course-num">05</span>
+                            <div>
+                                <h4>35-Day Dry-Aged Ribeye Cap</h4>
+                                <p>White oak ember sear, bone marrow glaze,
+                                    charred maitake · <em>Pair: Pauillac
+                                        Bordeaux Blend</em></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="course-num">06</span>
+                            <div>
+                                <h4>Comté 24-Month & Honeycomb</h4>
+                                <p>Walnut levain crisp, poached pear compote ·
+                                    <em>Pair: Vin Jaune, Jura</em></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="course-num">07</span>
+                            <div>
+                                <h4>Dark Valrhona Ganache & Espresso</h4>
+                                <p>Roasted hazelnut ice cream, olive oil sea
+                                    salt · <em>Pair: Banyuls Rimage</em></p>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <div class="tasting-actions">
+                        <button class="btn-outline add-tasting-btn"
+                            data-name="7-Course Tasting Menu" data-price="195"
+                            type="button">
+                            Add Tasting Menu ($195) to List
+                        </button>
+                        <button class="btn-gold add-tasting-btn"
+                            data-name="7-Course Tasting + Wine Pairing"
+                            data-price="295" type="button">
+                            Add With Wine Pairing ($295) to List
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-head centered">
+                    <p class="eyebrow">Atmosphere</p>
+                    <h2 class="section-title">Inside Aurora</h2>
+                    <p class="section-lead">Warm timber, hand-thrown ceramics,
+                        glowing embers, and evenings that unfold without
+                        rush.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gal-item gal-wide">
+                        <img
+                            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80"
+                            alt="Warm modern restaurant interior with ambient lighting">
+                        <figcaption>Evening Service in the Main Dining
+                            Room</figcaption>
+                    </figure>
+                    <figure class="gal-item">
+                        <img
+                            src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80"
+                            alt="Craft cocktail with citrus garnish on dark bar">
+                        <figcaption>Smoked Botanical Aperitifs</figcaption>
+                    </figure>
+                    <figure class="gal-item">
+                        <img
+                            src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80"
+                            alt="Artisanal dessert and cocktail presentation">
+                        <figcaption>Late-Night Patisserie &
+                            Digestifs</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer" id="contact">
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="brand">
+                        <span class="brand-mark">A</span>
+                        <span class="brand-text">AURORA</span>
+                    </a>
+                    <p>142 Mercer Street, SoHo<br>New York, NY 10012</p>
+                    <p class="footer-note">reservations@aurorabistro.com · (212)
+                        555-0194</p>
+                </div>
+
+                <div>
+                    <h4>Hours</h4>
+                    <p>Tue – Thu: 5:30 PM – 10:30 PM</p>
+                    <p>Fri – Sat: 5:00 PM – 11:30 PM</p>
+                    <p>Sunday: 5:00 PM – 10:00 PM (Monday Closed)</p>
+                </div>
+
+                <div>
+                    <h4>Dress & Dining</h4>
+                    <p>Smart evening attire encouraged.</p>
+                    <p>Dietary adaptations gladly arranged with 24h notice.</p>
+                </div>
+
+                <div class="footer-cta">
+                    <h4>Plan Your Evening</h4>
+                    <p>Curate your tasting list and lock in preferred
+                        seating.</p>
+                    <button class="btn-gold" id="footerResBtn"
+                        type="button">Reserve a Table</button>
+                </div>
+            </div>
+            <div class="container footer-bottom">
+                <span>© 2026 AURORA Bistro. All rights reserved.</span>
+                <span>Wood-Fired Cuisine & Cellar</span>
+            </div>
+        </footer>
+
+        <aside class="drawer-backdrop" id="drawerBackdrop"
+            aria-hidden="true"></aside>
+        <aside class="drawer" id="tastingDrawer" aria-label="Your Tasting List">
+            <div class="drawer-head">
+                <h3>Your Tasting List</h3>
+                <button class="icon-close" id="closeDrawerBtn" type="button"
+                    aria-label="Close Drawer">✕</button>
+            </div>
+            <p class="drawer-sub">Select dishes or pairings to attach as notes
+                to your table reservation.</p>
+            <div class="drawer-items" id="drawerItems"></div>
+            <div class="drawer-foot">
+                <div class="drawer-total-row">
+                    <span>Estimated Selection Total</span>
+                    <strong id="drawerTotal">$0</strong>
+                </div>
+                <button class="btn-gold full-width" id="drawerBookBtn"
+                    type="button">Continue to Reservation</button>
+            </div>
+        </aside>
+
+        <div class="modal-backdrop" id="resModalBackdrop" aria-hidden="true">
+            <div class="modal" role="dialog" aria-modal="true"
+                aria-labelledby="modalTitle">
+                <div class="modal-head">
+                    <div>
+                        <span class="eyebrow">Instant Table Request</span>
+                        <h3 id="modalTitle">Reserve at AURORA</h3>
+                    </div>
+                    <button class="icon-close" id="closeModalBtn" type="button"
+                        aria-label="Close Modal">✕</button>
+                </div>
+
+                <form id="reservationForm" class="modal-form">
+                    <div class="form-row-2">
+                        <div class="form-field">
+                            <label for="resName">Full Name</label>
+                            <input type="text" id="resName" required
+                                placeholder="Elena Rostova">
+                        </div>
+                        <div class="form-field">
+                            <label for="resEmail">Email Address</label>
+                            <input type="email" id="resEmail" required
+                                placeholder="elena@example.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row-3">
+                        <div class="form-field">
+                            <label for="resGuests">Guests</label>
+                            <select id="resGuests">
+                                <option value="2 Guests">2 Guests</option>
+                                <option value="3 Guests">3 Guests</option>
+                                <option value="4 Guests" selected>4
+                                    Guests</option>
+                                <option value="6 Guests">6 Guests</option>
+                                <option value="8 Guests">8 Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="resDate">Date</label>
+                            <input type="date" id="resDate" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="resTime">Time</label>
+                            <select id="resTime">
+                                <option value="5:30 PM">5:30 PM</option>
+                                <option value="6:45 PM">6:45 PM</option>
+                                <option value="8:00 PM" selected>8:00
+                                    PM</option>
+                                <option value="9:15 PM">9:15 PM</option>
+                                <option value="10:15 PM">10:15 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-field">
+                            <label for="resZone">Dining Room</label>
+                            <select id="resZone">
+                                <option value="Main Dining Room">Main Dining
+                                    Room</option>
+                                <option value="Chef's Tasting Counter">Chef's
+                                    Tasting Counter</option>
+                                <option value="The Wine Vault">The Wine
+                                    Vault</option>
+                                <option value="Terrace Sunset Lounge">Terrace
+                                    Sunset Lounge</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="resOccasion">Occasion (Optional)</label>
+                            <select id="resOccasion">
+                                <option value="Evening Dining">Evening
+                                    Dining</option>
+                                <option value="Anniversary">Anniversary</option>
+                                <option value="Birthday">Birthday</option>
+                                <option value="Business Dinner">Business
+                                    Dinner</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="resNotes">Selected Tasting Items & Dietary
+                            Notes</label>
+                        <textarea id="resNotes" rows="3"
+                            placeholder="Allergies, seating preference, or selected dishes..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-gold full-width">Confirm
+                        Reservation Request</button>
+                </form>
+
+                <div class="ticket-box hidden" id="confirmationTicket">
+                    <div class="ticket-badge">Reservation Confirmed</div>
+                    <h4>We Look Forward to Welcoming You</h4>
+                    <p id="ticketSummary"></p>
+                    <div class="ticket-code-wrap">
+                        <span>Confirmation Code</span>
+                        <strong id="ticketCode">AUR-8492</strong>
+                    </div>
+                    <button type="button" class="btn-outline full-width"
+                        id="doneTicketBtn">Done</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
